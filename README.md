@@ -506,11 +506,6 @@ streamlit run main.py --logger.level=debug
 - [ ] **Docker Containerization**: Package for easy deployment
 - [ ] **Kubernetes Orchestration**: Deploy on cloud platforms (AWS, GCP, Azure)
 
----
-
-## License
-
-See the [LICENSE](LICENSE) file for licensing information.
 
 ---
 
@@ -534,22 +529,10 @@ This chatbot provides responses based exclusively on your college's verified dat
 
 For sensitive inquiries, always escalate to appropriate human representatives.
 
----
-
-## Contact
-
-- 📧 Email: [shahdeep1406@gmail.com](mailto:shahdeep1406@gmail.com)
-- 🐙 GitHub: [DeepShah1406](https://github.com/DeepShah1406)
-- 💼 LinkedIn: [deepshah1406](https://www.linkedin.com/in/deepshah1406)
-
----
 
 ## **Acknowledgments**
 
 - **LangChain**: For building robust chains of logic for querying and text processing.
 - **Chroma**: For efficiently managing and querying vectorized data.
 
----
 
-**Last Updated**: December 2025  
-**Version**: 1.0.0
